@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: quickstartproject
+
+  datasource:
+    username: myuser
+    password: mypassword
+    driver-class-name: org.postgresql.Driver
+    url: jdbc:postgresql://localhost:5432/mydb
+
+  jpa:
+    hibernate:
+      ddl-auto: update
