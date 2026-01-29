@@ -17,3 +17,5 @@ Thumbs.db
 ### Properties ###
 *.properties
 !**/maven-wrapper.properties
+
+*.yaml
